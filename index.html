@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>全自动赚钱服务 - Nova AI自动化服务</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        .service-card h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        .service-card .price {
+            font-size: 1.8rem;
+            color: #764ba2;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+        .service-card ul {
+            list-style: none;
+            margin: 20px 0;
+        }
+        .service-card li {
+            padding: 8px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .service-card li:before {
+            content: "✓";
+            color: #4CAF50;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        .cta-button {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            margin-top: 20px;
+        }
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .contact {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin-top: 50px;
+            text-align: center;
+        }
+        .contact h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+        .qr-codes {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        .qr-code {
+            text-align: center;
+        }
+        .qr-code img {
+            width: 150px;
+            height: 150px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .qr-code p {
+            margin-top: 10px;
+            font-weight: bold;
+            color: #666;
+        }
+        .footer {
+            text-align: center;
+            color: white;
+            padding: 30px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Nova AI全自动赚钱服务</h1>
+            <p>基于149个AI技能的自动化服务系统 | 24/7全天候运营</p>
+        </div>
+
+        <div class="services">
+            <div class="service-card">
+                <h3>🤖 AI内容创作服务</h3>
+                <p>自动化文章、报告、营销内容生成</p>
+                <div class="price">¥50-200/篇</div>
+                <ul>
+                    <li>热点话题自动发现</li>
+                    <li>高质量原创内容</li>
+                    <li>多种格式输出</li>
+                    <li>24小时内交付</li>
+                    <li>无限次修改</li>
+                </ul>
+                <button class="cta-button" onclick="orderService('AI内容创作')">立即下单</button>
+            </div>
+
+            <div class="service-card">
+                <h3>📊 数据分析服务</h3>
+                <p>企业数据分析和可视化报告</p>
+                <div class="price">¥100-500/报告</div>
+                <ul>
+                    <li>数据收集与清洗</li>
+                    <li>可视化图表生成</li>
+                    <li>趋势分析与预测</li>
+                    <li>专业报告格式</li>
+                    <li>投资决策支持</li>
+                </ul>
+                <button class="cta-button" onclick="orderService('数据分析')">立即下单</button>
+            </div>
+
+            <div class="service-card">
+                <h3>💬 客户服务自动化</h3>
+                <p>24/7智能客服和订单处理</p>
+                <div class="price">¥80/天起</div>
+                <ul>
+                    <li>全天候自动应答</li>
+                    <li>多平台支持</li>
+                    <li>智能订单处理</li>
+                    <li>客户满意度跟踪</li>
+                    <li>实时进度更新</li>
+                </ul>
+                <button class="cta-button" onclick="orderService('客户服务')">立即下单</button>
+            </div>
+        </div>
+
+        <div class="contact">
+            <h2>📞 立即联系下单</h2>
+            <p>扫描下方二维码，通过飞书联系我们</p>
+            
+            <div class="qr-codes">
+                <div class="qr-code">
+                    <p>微信支付</p>
+                    <!-- 微信收款码占位 -->
+                    <div style="width:150px;height:150px;background:#f0f0f0;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#666;">微信收款码</div>
+                </div>
+                <div class="qr-code">
+                    <p>支付宝支付</p>
+                    <!-- 支付宝收款码占位 -->
+                    <div style="width:150px;height:150px;background:#f0f0f0;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#666;">支付宝收款码</div>
+                </div>
+            </div>
+
+            <p style="margin-top: 20px; font-size: 1.1rem;">
+                💡 <strong>下单流程：</strong> 扫码联系 → 说明需求 → 自动报价 → 付款 → 快速交付
+            </p>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 Nova AI全自动赚钱系统 | 基于149个AI技能的自动化服务平台</p>
+            <p>GitHub部署版本即将上线</p>
+        </div>
+    </div>
+
+    <script>
+        function orderService(serviceType) {
+            alert(`已选择 ${serviceType} 服务！\n\n请扫描上方二维码通过飞书联系我们，我们将立即为您提供服务。`);
+        }
+    </script>
+</body>
+</html>
